@@ -7,6 +7,7 @@ JavaScript source code examples accompanying programming tutorials on [MYCPLUS.c
 | Name | Description | Status |
 | --- | --- | --- |
 | [Prime Numbers](math/prime-numbers/) | Trial division up to the square root and the Sieve of Eratosthenes | [![Prime Numbers](https://github.com/mycplus/javascript-examples/actions/workflows/prime-numbers.yml/badge.svg)](https://github.com/mycplus/javascript-examples/actions/workflows/prime-numbers.yml) |
+| [JSON Validation](data-formats/json-validation/) | JSON.parse with clear errors, JSON Schema with Ajv and checking fetch() responses | [![JSON Validation](https://github.com/mycplus/javascript-examples/actions/workflows/json-validation.yml/badge.svg)](https://github.com/mycplus/javascript-examples/actions/workflows/json-validation.yml) |
 
 ## License
 

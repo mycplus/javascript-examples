@@ -1,0 +1,25 @@
+valid/array.json: valid
+valid/escapes.json: valid
+valid/number.json: valid
+valid/numbers.json: valid
+valid/string.json: valid
+valid/user.json: valid
+valid/whitespace.json: valid
+invalid/bad-escape.json: invalid (Bad escaped character in JSON at position 13 (line 1 column 14))
+invalid/capital-true.json: invalid (Unexpected token 'T', "{"active": True} " is not valid JSON)
+invalid/comment.json: invalid (Expected ',' or '}' after property value in JSON at position 11 (line 2 column 10))
+invalid/empty.json: invalid (Unexpected end of JSON input)
+invalid/hex-number.json: invalid (Expected ',' or '}' after property value in JSON at position 10 (line 1 column 11))
+invalid/html-page.json: invalid (Unexpected token '<', "<!doctype "... is not valid JSON)
+invalid/leading-dot.json: invalid (Unexpected token '.', "{"ratio": .5} " is not valid JSON)
+invalid/leading-zero.json: invalid (Unexpected number in JSON at position 10 (line 1 column 11))
+invalid/mismatched-bracket.json: invalid (Expected ',' or ']' after array element in JSON at position 11 (line 1 column 12))
+invalid/missing-comma.json: invalid (Expected ',' or '}' after property value in JSON at position 8 (line 1 column 9))
+invalid/nan.json: invalid (Unexpected token 'N', "{"score": NaN} " is not valid JSON)
+invalid/raw-newline.json: invalid (Bad control character in string literal in JSON at position 13 (line 1 column 14))
+invalid/single-quotes.json: invalid (Expected property name or '}' in JSON at position 1 (line 1 column 2))
+invalid/trailing-comma.json: invalid (Expected double-quoted property name in JSON at position 16 (line 1 column 17))
+invalid/two-values.json: invalid (Unexpected non-whitespace character after JSON at position 8 (line 1 column 9))
+invalid/unclosed.json: invalid (Expected ',' or '}' after property value in JSON at position 8 (line 2 column 1))
+invalid/undefined.json: invalid (Unexpected token 'u', "{"note": undefined} " is not valid JSON)
+invalid/unquoted-key.json: invalid (Expected property name or '}' in JSON at position 1 (line 1 column 2))

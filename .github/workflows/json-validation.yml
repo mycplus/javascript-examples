@@ -1,0 +1,22 @@
+name: JSON Validation
+
+on:
+  push:
+    paths: ['data-formats/json-validation/**', '.github/workflows/json-validation.yml']
+  pull_request:
+    paths: ['data-formats/json-validation/**', '.github/workflows/json-validation.yml']
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: data-formats/json-validation
+    steps:
+      - uses: actions/checkout@v5
+      # The expected error messages are V8's; pin the Node.js line they come from.
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Tests and deliberate mistakes
+        run: sh run_all.sh

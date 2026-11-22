@@ -1,0 +1,6 @@
+edge/big-integers.json: accepted, value [9007199254740992,1.2345678901234568e+22]
+edge/bom.json: rejected (Unexpected token '\uFEFF', "\uFEFF{"a": 1} " is not valid JSON)
+edge/deep-nesting.json: accepted
+edge/duplicate-keys.json: accepted, value {"a":2}
+edge/lone-surrogate.json: accepted, value "\ud800"
+edge/nan.json: rejected (Unexpected token 'N', "{"score": NaN} " is not valid JSON)

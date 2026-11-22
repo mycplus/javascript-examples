@@ -1,0 +1,12 @@
+schema/user-bad-role.json: invalid
+  /roles/1: must be equal to one of the allowed values
+schema/user-extra-field.json: invalid
+  /: must NOT have additional properties ("nickname")
+schema/user-missing-email.json: invalid
+  /: must have required property 'email'
+schema/user-ok.json: valid
+schema/user-score-range.json: invalid
+  /score: must be <= 100
+schema/user-wrong-types.json: invalid
+  /id: must be integer
+  /score: must be number
